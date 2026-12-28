@@ -1,6 +1,6 @@
 cask "revoke" do
-  version "1.8.1"
-  sha256 "6cc762e673f88c6b181641aec751c6b7bdbfd4cfb396b08657483bac83a0ca9f"
+  version "1.9.0"
+  sha256 "585b334a0b4850ab2344af84527db82856d4422d4f23061868e39be51437fc1d"
 
   url "https://github.com/benjweaver/revoke/releases/download/v#{version}/Revoke-#{version}.zip"
   name "Revoke"
